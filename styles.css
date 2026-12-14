@@ -1,0 +1,148 @@
+
+/* Sets the font, colors and spacing of the page. */
+body {
+    font-family: 'Baloo 2', cursive, sans-serif;
+    background-color: rgb(202, 202, 202);
+    color: #0f4100;
+    font-weight: 800;
+    text-align: center;
+    margin: 25px;
+}
+
+/* Adds a line below the header. */
+header {
+    border-bottom: 1px solid black;
+    max-width: 1200px;
+    margin: 0 auto 20px;
+}
+
+/* Makes the title bold and black. */
+h1 {
+    font-weight: bold;
+    color: #000;
+}
+
+/* Places the quiz and map next to each other. */
+main {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 12px;
+}
+
+/* Sets the size and spacing of the quiz. */
+.quiz {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+}
+
+/* Styles the box showing the timer and scores. */
+.dashboard {
+    padding: 1px;
+    background-color: #5aac75;
+    color: #0f4100;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+/* Adds space between the scores. */
+.dashboard p {
+    margin: 10px;
+}
+
+/* Styles the question box. */
+.messages {
+    background-color: #6e6d6d;
+    padding: 12px;
+    margin-top: 20px;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+/* Sets the size of the map area. */
+.map-container {
+    flex: 2;
+    min-width: 0;
+    position: relative;
+    height: 650px;
+}
+
+/* Makes the map fill its box. */
+#map {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(202, 202, 202);
+    border-radius: 10px;
+}
+
+/* Places the coordinates in the bottom-right corner. */
+.coordinates {
+    position: absolute;
+    bottom: 30px;
+    right: 10px;
+    background-color: white;
+    color: #0f4100;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #8b8b8b;
+    border-radius: 10px;
+    text-align: left;
+    pointer-events: none;
+}
+
+/* Removes extra space between the coordinates. */
+.coordinates p {
+    margin: 0;
+}
+
+/* Makes both buttons the same size and color. */
+button {
+    background-color: #8b8b8b;
+    color: white;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Turns the button green when hovered over. */
+button:hover {
+    background-color: #187900;
+}
+
+/* Makes the button gray when it cannot be clicked. */
+button:disabled {
+    background-color: #cacaca;
+    cursor: not-allowed;
+}
+
+/* Makes correct answers green. */
+.correct {
+    color: #187900;
+}
+
+/* Makes incorrect answers red. */
+.incorrect {
+    color: #b00020;
+}
+
+/* Adjusts the layout for smaller screens. */
+@media (max-width: 700px) {
+    /* Places the map below the quiz. */
+    main {
+        flex-direction: column;
+    }
+
+    /* Makes the map shorter. */
+    .map-container {
+        flex: none;
+        height: 500px;
+    }
+}

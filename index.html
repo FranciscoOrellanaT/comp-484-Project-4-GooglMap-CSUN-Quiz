@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSUN Map Quiz</title>
+    <!-- Google Fonts. -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700;800&display=swap">
+    <!-- Connects the CSS file. -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CSUN Map Quiz</h1>
+    </header>
+
+    <main>
+
+        <!-- Main section containing the quiz. -->
+        <section class="quiz">
+
+            <h2>Find the location</h2>
+
+            <p>Double-click on the map to select your answer.</p>
+
+            <!-- Displays the question number, timer and scores. -->
+            <div class="dashboard">
+
+                <p id="progress">Question: 1/5</p>
+
+                <p id="timer">Time: 00:00</p>
+
+                <p id="correct">Correct: 0</p>
+
+                <p id="incorrect">Incorrect: 0</p>
+
+            </div>
+
+            <!-- Displays the current question. -->
+            <h3 id="question" class="messages">Loading map...</h3>
+
+            <!-- Displays the result of each question. -->
+            <div id="results" aria-live="polite"></div>
+
+            <!-- Displays the final score. -->
+            <h2 id="summary" aria-live="polite"></h2>
+
+            <!-- Displays the total completion time. -->
+            <p id="final-time"></p>
+
+            <!-- Starts the quiz and timer. -->
+            <button id="start">Start Quiz</button>
+
+            <!-- Allows the user to restart the quiz. -->
+            <button id="restart">Restart Quiz</button>
+
+        </section>
+
+        <!-- Container for Google Maps and coordinates. -->
+        <div class="map-container">
+
+            <!-- Displays the CSUN campus map. -->
+            <div id="map" aria-label="CSUN campus map"></div>
+
+            <!-- Displays the current latitude and longitude. -->
+            <div class="coordinates">
+
+                <p id="latitude">Latitude: --</p>
+
+                <p id="longitude">Longitude: --</p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Connects the JavaScript file. -->
+    <script src="script.js"></script>
+
+    <!-- Connects the Google Maps API. -->
+    <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDkdnIOZIeupzpNhd4EQzm-bO5c-ylOXZg&amp;callback=initMap&amp;loading=async"></script>
+</body>
+
+</html>
