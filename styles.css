@@ -134,7 +134,7 @@ button:disabled {
 }
 
 /* Adjusts the layout for smaller screens. */
-@media (max-width: 700px) {
+@media (max-width: 430px) {
     /* Places the map below the quiz. */
     main {
         flex-direction: column;
